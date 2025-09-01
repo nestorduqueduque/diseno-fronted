@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AdmiCon - Panel de Administración</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&family=Poppins:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+   <div class="dashboard-container">
+        <!-- Left Sidebar -->
+        <div class="sidebar">
+            <!-- Dark Green Header -->
+            <div class="sidebar-header">
+                <!-- Hamburger Menu -->
+                <div class="hamburger-menu">
+                    <div class="hamburger-line"></div>
+                    <div class="hamburger-line"></div>
+                    <div class="hamburger-line"></div>
+                </div>
+                
+                <!-- AdmiCon Logo -->
+                <div class="logo">AdmiCon</div>
+            </div>
+
+            <!-- Sidebar Content -->
+            <div class="sidebar-content">
+                <!-- Administrator Title -->
+                <h2 class="admin-title">Administrador</h2>
+
+                <!-- Navigation Items -->
+                <div class="nav-items">
+                    <!-- Inicio -->
+                    <div class="nav-item">
+                        <div class="nav-icon"></div>
+                        <span class="nav-text">Inicio</span>
+                    </div>
+
+                    <!-- Divider -->
+                    <div class="nav-divider"></div>
+
+                    <!-- Perfil -->
+                    <div class="nav-item">
+                        <div class="nav-icon"></div>
+                        <span class="nav-text">Perfil</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Main Content Area -->
+        <div class="main-content">
+            <!-- Top Header -->
+            <div class="top-header">
+                <!-- Mobile Menu Button / Back Arrow -->
+                <button class="mobile-menu-btn">
+                    <div class="mobile-menu-line"></div>
+                    <div class="mobile-menu-line"></div>
+                    <div class="mobile-menu-line"></div>
+                </button>
+                <button class="back-btn" onclick="window.location.href='admicon-dashboard.html'">
+                    <svg width="26" height="33" viewBox="0 0 26 33" fill="none">
+                        <path d="M24 2L4 17.3826L24 31" stroke="#5D4F4F" stroke-width="4" stroke-linecap="round"/>
+                    </svg>
+                </button>
+
+                <!-- Search Bar -->
+                <div class="search-container">
+                    <div class="search-input">
+                        <span class="search-placeholder">BUSCAR</span>
+                    </div>
+                    <button class="search-btn">
+                        <svg width="17" height="17" viewBox="0 0 17 17" fill="none">
+                            <circle cx="8.5" cy="8.5" r="7.5" stroke="white" stroke-width="2"/>
+                        </svg>
+                        <svg width="11" height="15" viewBox="0 0 11 15" fill="none">
+                            <path d="M10 1.5L1 13.5" stroke="white" stroke-width="2"/>
+                        </svg>
+                    </button>
+                </div>
+
+                <!-- Exit Button and Profile -->
+                <div class="header-actions">
+                    <button class="exit-btn" onclick="window.location.href='index.html'">
+                        <span>Salir</span>
+                    </button>
+                    <div class="profile-photo"></div>
+                </div>
+            </div>
+
+            <!-- Content Sections -->
+            <div class="content-sections">
+                <!-- Left Content Area -->
+                <div class="left-content">
+                    <!-- User Management Section -->
+                    <div class="section">
+                        <h3 class="section-title">Registro de Celador</h3>
+                    
+                        <div class="section-content">
+                            <!-- Registro de celador -->
+                            <form class="form form--registro">
+                                <!-- Fila 1 - Nombres -->
+                                <div class="form__row">
+                                    <label class="form__label">Nombres</label>
+                                    <input type="text" placeholder="Nombres" class="form__input">
+                                </div>
+
+                                <!-- Fila 2 - Apellidos -->
+                                <div class="form__row">
+                                    <label class="form__label">Apellidos</label>
+                                    <input type="text" placeholder="Apellidos" class="form__input">
+                                </div>
+
+                                <!-- Fila 3 - Tipo y número de documento -->
+                                <div class="form__row form__row--grid">
+                                    <div class="form__row">
+                                        <label class="form__label">Tipo de documento</label>
+                                        <input type="text" placeholder="C.C" class="form__input">
+                                    </div>
+                                    <div class="form__row">
+                                        <label class="form__label">Documento</label>
+                                        <input type="text" placeholder="Número de documento" class="form__input">
+                                    </div>
+                                </div>
+
+                                <!-- Fila 4 - Fecha de nacimiento -->
+                                <div class="form__row">
+                                    <label class="form__label">Fecha de nacimiento</label>
+                                    <div class="form__row form__row--date">
+                                        <input type="text" placeholder="DD" class="form__input form__input--center">
+                                        <input type="text" placeholder="MM" class="form__input form__input--center">
+                                        <input type="text" placeholder="AA" class="form__input form__input--center">
+                                    </div>
+                                </div>
+
+                                <!-- Fila 5 - Correo y Teléfono -->
+                                <div class="form__row form__row--grid">
+                                    <div class="form__row">
+                                        <label class="form__label">Correo</label>
+                                        <input type="email" placeholder="correo@correo.com" class="form__input">
+                                    </div>
+                                    <div class="form__row">
+                                        <label class="form__label">Celular</label>
+                                        <input type="tel" placeholder="Número de celular" class="form__input">
+                                    </div>
+                                </div>
+
+                                <!-- Fila 6 - Dirección -->
+                                <div class="form__row">
+                                    <label class="form__label">Dirección</label>
+                                    <input type="text" placeholder="Dirección" class="form__input">
+                                </div>
+
+                                <!-- Botón -->
+                                <button type="submit" class="form__submit">Crear cuenta</button>
+                            </form>
+
+                        </div>
+                    </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

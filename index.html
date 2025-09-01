@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AdmiCon - Inicio de sesión</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&family=Poppins:wght@275;400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container login-page">
+    <!-- Left Side -->
+    <div class="image-section">
+      <img src="https://api.builder.io/api/v1/image/assets/TEMP/1182b95a44dd5703699f7b08b667a4f1c03545e2?width=1314" alt="Building facade" class="background-image"/>
+      <div class="overlay">
+        <h1 class="brand-title">AdmiCon</h1>
+      </div>
+    </div>
+
+    <!-- Right Side -->
+    <div class="form-section">
+      <div class="form-container">
+        <div class="mobile-branding">
+          <h1 class="mobile-brand-title">AdmiCon</h1>
+        </div>
+
+        <form class="login-form" id="loginForm">
+            <h2 class="form-title">Inicio de sesión</h2>
+
+            <div class="field-group">
+                <label class="field-label">Email</label>
+                <div class="input-container">
+                <input type="email" id="email" placeholder="correo@correo.com" class="input-field" required/>
+                <div class="input-underline"></div>
+                </div>
+            </div>
+
+            <div class="field-group">
+                <label class="field-label">Contraseña</label>
+                <div class="input-container">
+                <input type="password" id="password" placeholder="Introduce tu contraseña (NO REAL)" class="input-field" required/>
+                <div class="input-underline"></div>
+                </div>
+            </div>
+
+            <div class="checkbox-container">
+                <div class="checkbox-wrapper">
+                <input type="checkbox" id="remember" class="checkbox-input"/>
+                <label for="remember" class="checkbox-label">
+                    <div class="checkbox-custom">
+                    <div class="checkbox-check"></div>
+                    </div>
+                    <span class="checkbox-text">Recordarme</span>
+                </label>
+                </div>
+            </div>
+
+            <div class="button-container">
+                <button type="submit" class="login-button">Ingresar</button>
+            </div>
+
+            <div class="forgot-password-container">
+                <button type="button" class="forgot-password-link">Recuperar contraseña</button>
+            </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</body>
+<script src="login.js"></script>
+</html>
